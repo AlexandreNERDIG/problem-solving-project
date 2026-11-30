@@ -12,11 +12,12 @@
 - **Stack:** Python 3, Matplotlib, Pytest.
 
 ## Algorithm Description
-- **Name:** Greedy by Value/Weight Ratio (ou Dynamic Programming si tu as choisi ça).
-- **Idea:** Tri des objets par ratio valeur/poids décroissant et sélection des meilleurs tant que la capacité le permet.
-- **Inputs & Outputs:** Input = JSON avec capacité et liste d'objets. Output = Liste des IDs d'objets choisis.
+- **Name:** Greedy by Value/Weight Ratio.
+- **Idea:** Sorting items by decreasing value-to-weight ratio and selecting the best ones as long as capacity allows.
+- **Inputs & Outputs:** Input = JSON with capacity and list of items. Output = List of chosen item IDs.
 
 ## How to Run
 1. Activer l'environnement virtuel :
    ```bash
    source .venv/bin/activate  # ou .venv\Scripts\activate sur Windows
+   PYTHONPATH=. .venv/bin/python src/app.py
